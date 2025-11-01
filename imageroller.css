@@ -1,0 +1,32 @@
+9*{
+    padding: 0px;
+    margin: 0px;
+}
+.slider{
+    width: 100vw;
+    height: 208px;
+    overflow: hidden;
+    position: relative;
+}
+.slide{
+    display: flex;
+    width: calc(100vw * 5);
+       animation: roller 20s 2s infinite  ease-in-out;
+}
+@keyframes roller {
+     0%{transform:translateX(0vw);}
+     20%{transform:translateX(0vw);}
+   25%{transform: translateX(-100vw);}
+    45%{transform: translateX(-100vw);}
+    50%{transform: translateX(-200vw);}
+     70%{transform: translateX(-200vw);}
+     75%{transform: translateX(-300vw);}
+      95%{transform: translateX(-300vw);}
+      100%{transform: translateX(-400vw);} 
+}
+.slide img{
+    height: 208px;
+    width: 100vw;
+    margin-right: 10px;
+    object-fit: cover;
+}
